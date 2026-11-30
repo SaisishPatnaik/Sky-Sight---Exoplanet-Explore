@@ -1,4 +1,4 @@
-﻿# 🪐 Planet Finder
+﻿# 🪐 Sky Sight - Exoplanet Explorer
 
 An interactive exoplanet exploration platform powered by real data from the **NASA Exoplanet Archive**.
 
@@ -69,7 +69,7 @@ PlanetFinder/
 
 ## 🌌 Project Purpose
 
-Planet Finder aims to make exoplanet research and astronomical data more accessible through interactive visualization and educational exploration.
+Sky Sight - Exoplanet Explorer aims to make exoplanet research and astronomical data more accessible through interactive visualization and educational exploration.
 
 **Note:** Habitability screening is preliminary and does not establish whether a planet can support life. 3D orbital visualizations use illustrative spacing rather than physically accurate orbital scales.
 
