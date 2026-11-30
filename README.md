@@ -4,6 +4,9 @@ An interactive exoplanet exploration platform powered by real data from the **NA
 
 Explore thousands of confirmed exoplanets, investigate their discovery methods, compare planetary characteristics, and visualize planetary systems in interactive 3D.
 
+Live Link : https://sky-sight---exoplanet-explore-xycr47x7wnj8ig73ujkda5.streamlit.app/
+
+
 ## ✨ Features
 
 - **NASA Data Integration** – Explore confirmed exoplanets using NASA archive data.
